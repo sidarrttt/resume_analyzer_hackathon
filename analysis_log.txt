@@ -1,0 +1,25 @@
+============================================================
+Timestamp  : 2026-04-24 12:36:43
+Resume     : web-developer-resume-example.pdf
+Score      : 27% (Weak Match)
+Sections   : Education, Experience, Skills, Summary
+Matched    : accessibility, application, applications, applications using, aws, based, best, best practices, build, collaborate, css, design, designers, developer, development, environments, frameworks, functional, high, html
+Missing    : accessibility standards, agile, agile environments, angular, angular develop, angular knowledge, apis, application performance, applications., aws understanding, backend, backend services, backend technologies, based systems, build frontend, cloud, cloud platforms, communication, communication familiarity, control
+
+Suggestion :
+Your resume only matches 27% of the job description. You should significantly update it to align with this role.
+
+The following important keywords are missing from your resume: accessibility standards, agile, agile environments, angular, angular develop, angular knowledge, apis, application performance, applications., aws understanding, backend, backend services, backend technologies, based systems, build frontend. Try to incorporate these naturally into your Skills, Experience, or Summary sections.
+
+Your resume appears to be missing these sections: Projects, Certifications, Achievements, Languages. Adding them will make your resume more complete and ATS-friendly.
+
+Your resume already includes these relevant keywords: accessibility, application, applications, applications using, aws, based, best, best practices, build, collaborate. Make sure they appear in context within your experience bullets, not just listed.
+
+ATS Tips   :
+  1. Consider adding a Certifications section if you have relevant credentials.
+  2. Your match score is low — add more keywords from the job description.
+  3. Many keywords are missing — focus on relevant technical terms from the job description.
+  4. Save your resume as a PDF to preserve formatting across all ATS systems.
+  5. Use standard headings (Experience, Education, Skills) so ATS can parse them.
+============================================================
+
